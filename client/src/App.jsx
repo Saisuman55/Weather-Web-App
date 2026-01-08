@@ -25,7 +25,7 @@ function App(){
   return (
     <div className="container">
       <header><h1>Weather Web App</h1></header>
-      <WeatherSearch onSearch={doSearch}/>
+      <WeatherSearch onSearch={doSearch} isLoading={loading} />
       {loading && <p>Loading…</p>}
       {err && <p className="error">{err}</p>}
       <CurrentWeather data={current} />
