@@ -2,8 +2,12 @@ body{font-family:Inter,system-ui,Arial;margin:20px;background:#eef2ff;color:#111
 .container{max-width:900px;margin:0 auto;background:#fff;padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.05)}
 header h1{margin:0 0 10px}
 form{display:flex;gap:8px;margin-bottom:12px}
-input{flex:1;padding:8px;border-radius:6px;border:1px solid #ddd}
-button{padding:8px 12px;border-radius:6px;border:none;background:#2563eb;color:#fff;cursor:pointer}
+input{flex:1;padding:8px;border-radius:6px;border:1px solid #ddd;outline:none;transition:border-color 0.2s, box-shadow 0.2s}
+input:focus{border-color:#2563eb;box-shadow:0 0 0 2px rgba(37,99,235,0.2)}
+button{padding:8px 12px;border-radius:6px;border:none;background:#2563eb;color:#fff;cursor:pointer;transition:background-color 0.2s}
+button:hover:not(:disabled){background-color:#1d4ed8}
+button:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+button:disabled{background-color:#93c5fd;cursor:not-allowed}
 .card{padding:12px;background:#f8fafc;border-radius:6px;margin-bottom:10px}
 .forecast{display:flex;gap:8px;flex-wrap:wrap}
 .day{background:#fff;padding:8px;border-radius:6px;border:1px solid #eee;min-width:140px}
