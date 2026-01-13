@@ -3,7 +3,9 @@ body{font-family:Inter,system-ui,Arial;margin:20px;background:#eef2ff;color:#111
 header h1{margin:0 0 10px}
 form{display:flex;gap:8px;margin-bottom:12px}
 input{flex:1;padding:8px;border-radius:6px;border:1px solid #ddd}
-button{padding:8px 12px;border-radius:6px;border:none;background:#2563eb;color:#fff;cursor:pointer}
+button{padding:8px 12px;border-radius:6px;border:none;background:#2563eb;color:#fff;cursor:pointer;transition:background 0.2s}
+button:hover{background:#1d4ed8}
+button:focus-visible,input:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
 .card{padding:12px;background:#f8fafc;border-radius:6px;margin-bottom:10px}
 .forecast{display:flex;gap:8px;flex-wrap:wrap}
 .day{background:#fff;padding:8px;border-radius:6px;border:1px solid #eee;min-width:140px}
