@@ -27,7 +27,7 @@ function App(){
       <header><h1>Weather Web App</h1></header>
       <WeatherSearch onSearch={doSearch}/>
       {loading && <p>Loading…</p>}
-      {err && <p className="error">{err}</p>}
+      {err && <p className="error" role="alert">{err}</p>}
       <CurrentWeather data={current} />
       <Forecast forecast={forecast} />
       <footer>Minor Project — Weather Web App</footer>
